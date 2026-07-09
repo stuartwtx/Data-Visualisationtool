@@ -1,0 +1,27 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Pycache / Compiled Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary folders / test artifacts
+.temp/
+.test_temp/
+
+# IDE / Editor configuration files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
